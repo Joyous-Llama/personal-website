@@ -1,0 +1,17 @@
+# Assets (not needed in repo, hosted on S3)
+assets/
+
+# Environment files
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo

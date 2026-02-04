@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.google.com/recaptcha/api.js?render=YOUR_RECAPTCHA_SITE_KEY"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-img">
+                <img src="/assets/images/profile.webp" alt="Your Name">
+            </div>
+            <h1>Your Name</h1>
+            <p>Your Title</p>
+        </div>
+        
+        <div class="links">
+            <a href="https://linkedin.com/in/yourprofile" class="link-btn" target="_blank" rel="noopener">
+                LinkedIn
+            </a>
+            
+            <a href="https://github.com/yourusername" class="link-btn" target="_blank" rel="noopener">
+                GitHub
+            </a>
+            
+            <button class="link-btn" onclick="openModal('youtube')">
+                YouTube
+            </button>
+            
+            <button class="link-btn" onclick="openModal('resume')">
+                Resume
+            </button>
+            
+            <button class="link-btn" onclick="openModal('contact')">
+                Contact Me
+            </button>
+        </div>
+    </div>
+    
+    <div id="attachmentModal" class="modal">
+        <div class="modal-content attachment-modal">
+            <div class="modal-header">
+                <h3 id="modalTitle">Document</h3>
+                <button class="close" onclick="closeModal('attachmentModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="pdfContainer" class="pdf-container"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="contactModal" class="modal">
+        <div class="modal-content contact-modal">
+            <div class="modal-header">
+                <h3>Contact Me</h3>
+                <button class="close" onclick="closeModal('contactModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+                    <button type="submit" id="submitButton">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <div id="toast" class="toast"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
